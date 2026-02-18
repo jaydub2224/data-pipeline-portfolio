@@ -1,0 +1,18 @@
+2026-02-17 10:41:47,336 - INFO - Portfolio pipeline started
+2026-02-17 10:41:47,336 - INFO - Starting API ingestion
+2026-02-17 10:41:47,484 - INFO - Ingested 100 records into raw zone
+2026-02-17 10:41:47,485 - INFO - Starting incremental load
+2026-02-17 10:41:47,526 - INFO - Inserted 100 new rows
+2026-02-17 10:41:47,526 - INFO - Running analytics
+2026-02-17 10:41:47,528 - INFO - Total posts: 100
+2026-02-17 10:41:47,528 - INFO - Total users: 10
+2026-02-17 10:41:47,528 - INFO - Portfolio pipeline completed successfully
+2026-02-17 10:48:41,654 - INFO - Portfolio pipeline started
+2026-02-17 10:48:41,655 - INFO - Starting API ingestion
+2026-02-17 10:48:41,790 - INFO - Ingested 100 records into raw zone
+2026-02-17 10:48:41,790 - INFO - Starting incremental load
+2026-02-17 10:48:41,794 - INFO - Inserted 0 new rows
+2026-02-17 10:48:41,794 - INFO - Running analytics
+2026-02-17 10:48:41,795 - INFO - Total posts: 100
+2026-02-17 10:48:41,795 - INFO - Total users: 10
+2026-02-17 10:48:41,795 - INFO - Portfolio pipeline completed successfully
