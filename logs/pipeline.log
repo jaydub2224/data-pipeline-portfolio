@@ -16,3 +16,12 @@
 2026-02-17 10:48:41,795 - INFO - Total posts: 100
 2026-02-17 10:48:41,795 - INFO - Total users: 10
 2026-02-17 10:48:41,795 - INFO - Portfolio pipeline completed successfully
+2026-02-26 10:53:03,019 - INFO - Portfolio pipeline started
+2026-02-26 10:53:03,019 - INFO - Starting API ingestion
+2026-02-26 10:53:03,198 - INFO - Ingested 100 records into raw zone
+2026-02-26 10:53:03,198 - INFO - Starting incremental load (PostgreSQL)
+2026-02-26 10:53:03,366 - INFO - Upserted 100 rows into PostgreSQL posts table
+2026-02-26 10:53:03,366 - INFO - Running analytics (PostgreSQL)
+2026-02-26 10:53:03,422 - INFO - Total posts: 100
+2026-02-26 10:53:03,422 - INFO - Total users: 10
+2026-02-26 10:53:03,429 - INFO - Portfolio pipeline completed successfully

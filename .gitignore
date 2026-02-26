@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local config (DO NOT COMMIT PASSWORDS)
+config.py
+
+# Logs
+logs/
+
+# Raw data
+storage/raw_zone/
+
+# SQLite (if still exists)
+storage/warehouse.db
